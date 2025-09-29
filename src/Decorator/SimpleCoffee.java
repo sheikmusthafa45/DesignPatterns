@@ -1,0 +1,10 @@
+package Decorator;
+
+public class SimpleCoffee implements Coffee {
+	public String getDescription() {
+		return "Simple coffee";
+	}
+	public double getCost() {
+		return 2.0;
+	}
+}
